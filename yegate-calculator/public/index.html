@@ -1,0 +1,55 @@
+/ =============================================================================
+// 📁 ARCHIVO: public/index.html
+// 📍 UBICACIÓN: /yegate-calculator/public/index.html
+// 🎯 PROPÓSITO: Template HTML principal, metadatos y SEO
+// =============================================================================
+
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#14b8a6" />
+    
+    <!-- SEO y Meta Tags para Instagram/Facebook -->
+    <meta name="description" content="Calculadora de puntos oficial de Yégate - Explora Panamá y gana puntos por conocer tu patrimonio cultural" />
+    <meta name="keywords" content="Yégate, Panamá, turismo, cultura, patrimonio, gamificación, puntos" />
+    
+    <!-- Open Graph para compartir en redes sociales -->
+    <meta property="og:title" content="Mi Progreso Yégate - Explora Panamá" />
+    <meta property="og:description" content="Descubre cuántos puntos has ganado explorando el patrimonio cultural de Panamá" />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="%PUBLIC_URL%/yegate-share.png" />
+    
+    <!-- Twitter Cards -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Mi Progreso Yégate" />
+    <meta name="twitter:description" content="Explora Panamá y gana puntos por conocer tu cultura" />
+    
+    <title>Calculadora Yégate - Mi Progreso Cultural</title>
+    
+    <!-- Tailwind CSS desde CDN para desarrollo rápido -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Analytics (opcional - reemplaza UA-XXXXXXXXX-X con tu código) -->
+    <!-- 
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-XXXXXXXXX-X"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'UA-XXXXXXXXX-X');
+    </script>
+    -->
+  </head>
+  <body>
+    <noscript>Necesitas habilitar JavaScript para ver la aplicación Yégate.</noscript>
+    <div id="root"></div>
+    
+    <!-- 
+    Aquí React montará toda la aplicación.
+    El div con id="root" es donde se renderiza todo el componente YegatePointsCalculator
+    -->
+  </body>
+</html>
